@@ -1,0 +1,13 @@
+# Variables de entorno (claves)
+.env
+.env.*
+!.env.example
+
+# Generados por build.mjs
+config.js
+dist/
+
+# Vercel y sistema
+.vercel
+.DS_Store
+node_modules/
